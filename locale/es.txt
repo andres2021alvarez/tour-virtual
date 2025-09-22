@@ -1,0 +1,352 @@
+#: locale=es
+
+## Tour
+
+### Descripción
+
+### Título
+tour.name = Universidad de la Sabana
+
+## Skin
+
+### Botón
+Button_0399826A_2D79_4594_41BA_934A50D0E6B4.label = Vistas 360°
+Button_0AEB5577_2D08_CE7B_41B6_192923248F4E.label = Nosotros
+Button_0D75834E_2332_5770_418E_E033490EB985.label = INALDE
+Button_159E8020_0DE7_244C_418F_87C77895723E.label = Video Institucional
+Button_1D2C4FDF_2D7F_BAAB_4198_FBD1E9E469FF.label = Admisiones
+Button_8F6B7AC1_96D7_F9A0_41AF_2BDF64F5427F.label = Ubicación
+Button_B0454BBB_9C4D_2BA0_41D6_B0A5D2E16C96.label = CAF
+Button_B0C1FB94_9C4D_3460_41E0_29AFE2CAAC8B.label = Atelier
+Button_B1CF1C13_9C4D_6C60_41C5_1B3E21FFD141.label = Biblioteca
+Button_B39EAB92_9CB2_F460_41CC_B677C132CAC7.label = Oratorios
+Button_B56727B3_9CB3_1BA0_41D6_2D23425182E6.label = Edificio D
+Button_B5A5597C_9ECA_D59B_41DE_CFC9CD4BADF5.label = Casa de Gobierno
+Button_B5FAC9C2_9CB3_F7E1_41C9_629A1B6B59A9.label = Edificio F
+Button_B6323F8B_9CB3_2C60_41B6_918CE3391E1C.label = Edificio H
+Button_B65BFDDD_9C77_2FE3_41D9_1C660D2C63B2.label = Tomas aéreas
+Button_B6E3FAF3_9C4D_15A0_41DB_0B7302CD8BE7.label = Edificio Ad-Portas
+Button_B7B6CFBA_9CB3_2BA0_41CC_D74277FD8323.label = Edificio G
+Button_BA9361B2_9C4D_77A0_41DA_1F46F6318DD1.label = Campus
+Button_BAA4DE1C_9CB2_EC60_41D3_E54574752605.label = Edificio K
+Button_BACCEAEB_9CB3_15A0_41C8_1459D357F1A8.label = Edificio C
+Button_BAF81832_9CB3_74A1_41E3_8992EBBE6252.label = Edificio B
+Button_BB2575A3_9C4D_3FA0_41D8_43E61E45A173.label = Arena sabana y FABLAB
+
+### Texto Multilínea
+HTMLText_29DD1615_3597_79DF_41C4_7593739E5260.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:27.24324324324325px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:27.24px;font-family:'Helvetica';"><I>Campus del Puente del Común, Km. 7, Autopista Norte de Bogotá. Chía, Cundinamarca, Colombia.</I></SPAN></SPAN></DIV><p STYLE="margin:0; line-height:27.24px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:23.35px;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:27.24324324324325px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:27.24px;font-family:'Helvetica';"><I>Contact Center: 861 5555 / 861 6666. Apartado: 53753, Bogotá.</I></SPAN></SPAN></DIV><p STYLE="margin:0; line-height:27.24px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:23.35px;font-family:Arial, Helvetica, sans-serif;"/></p></div>
+HTMLText_8C97821C_96FC_68A0_41E1_76A438F192F4.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:5.330000000000002vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#003366;font-size:5.33vmin;font-family:'Bebas Neue Bold';">___</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:4.918032786885247vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:4.92vmin;font-family:'Helvetica';"><B>ADMISIONES:</B></SPAN></SPAN></DIV></div>
+HTMLText_8CB77CAE_96FC_79E0_41C6_21579DFCDE34.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:5.330000000000002vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#003366;font-size:5.33vmin;font-family:'Bebas Neue Bold';">___</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:4.918032786885247vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:4.92vmin;font-family:'Helvetica';"><B>NOSOTROS:</B></SPAN></SPAN></DIV></div>
+HTMLText_8CE37680_96FC_69A1_41B5_B619A130DD2F.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:5.330000000000002vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#003366;font-size:5.33vmin;font-family:'Bebas Neue Bold';">___</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:4.918032786885247vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:4.92vmin;font-family:'Helvetica';"><B>VISTAS 360°</B></SPAN></SPAN></DIV></div>
+HTMLText_8CF42B48_96FC_58AF_41E2_40BF19219B36.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:5.330000000000002vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#003366;font-size:5.33vmin;font-family:'Bebas Neue Bold';">___</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:4.918032786885247vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:4.92vmin;font-family:'Helvetica';"><B>UBICACIÓN</B></SPAN></SPAN></DIV></div>
+HTMLText_B480C599_A3F2_F726_41D6_91B30B3CAD41.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:5.330000000000002vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#003366;font-size:5.33vh;font-family:'Bebas Neue Bold';">___</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:4.918032786885247vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:4.92vh;font-family:'Helvetica';"><B>NOSOTROS:</B></SPAN></SPAN></DIV></div>
+HTMLText_B52DC866_A3F2_5DEA_41DB_42D2D37D33C5.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:5.330000000000002vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#003366;font-size:5.33vh;font-family:'Bebas Neue Bold';">___</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:4.918032786885247vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:4.92vh;font-family:'Helvetica';"><B>NOSOTROS:</B></SPAN></SPAN></DIV></div>
+
+### Etiqueta
+Label_72F07707_0FA9_3A43_41AC_9465CB566796.text = MAPA
+
+## Media
+
+### Título
+album_3050606F_2373_D8C2_4196_437519298674.label = Álbum de Fotos 2019_05_EX EDUCATION_PDDI 2019_CENA INTEGRACIÓN_17
+album_3050606F_2373_D8C2_4196_437519298674_0.label = 2019_05_EX EDUCATION_PDDI 2019_CENA INTEGRACIÓN_17
+album_3050606F_2373_D8C2_4196_437519298674_1.label = 2019_11_ALUMNI_TERCER SALÓN DE CONEXIÓN LABORAL_18
+album_3050606F_2373_D8C2_4196_437519298674_2.label = 2021_03_CEREMONIA ESCULTURA PAJAROS ANGEL_9
+album_3050606F_2373_D8C2_4196_437519298674_3.label = 2021_03_CEREMONIA ESCULTURA PAJAROS ANGEL_49
+album_3050606F_2373_D8C2_4196_437519298674_4.label = 2021_03_FORO DE PRESIDENTES_4
+album_3050606F_2373_D8C2_4196_437519298674_5.label = 2021_03_FORO DE PRESIDENTES_5
+album_30C8285C_2352_48C5_419B_0E7C21195479.label = Álbum de Fotos 2020_03_MBA_SEMANA INTERNACIONAL DE ELECTIVAS_43
+album_30C8285C_2352_48C5_419B_0E7C21195479_0.label = 2020_03_MBA_SEMANA INTERNACIONAL DE ELECTIVAS_43
+album_30C8285C_2352_48C5_419B_0E7C21195479_1.label = 2020_03_MBA_SEMANA INTERNACIONAL DE ELECTIVAS_46
+album_30C8285C_2352_48C5_419B_0E7C21195479_2.label = 2020_03_MBA_SEMANA INTERNACIONAL DE ELECTIVAS_72
+album_30C8285C_2352_48C5_419B_0E7C21195479_3.label = 2020_11_EX EDUCATION_PDDII 2020_REGRESO A INALDE_48
+album_30C8285C_2352_48C5_419B_0E7C21195479_4.label = 2020_11_EX EDUCATION_PDDII 2020_REGRESO A INALDE_50
+album_30C8285C_2352_48C5_419B_0E7C21195479_5.label = 2020_11_MBA_F.S_2019-2021_REGRESO A INALDE_27
+album_311D4103_2357_B842_41B5_3D0D2306E28C.label = Álbum de Fotos 2019_11_EX EDUCATION_SEMANA INTENSIVA_2
+album_311D4103_2357_B842_41B5_3D0D2306E28C_0.label = 2019_11_EX EDUCATION_SEMANA INTENSIVA_2
+album_311D4103_2357_B842_41B5_3D0D2306E28C_1.label = 2020_03_MBA_SEMANA INTERNACIONAL DE ELECTIVAS_64
+album_36CEC440_2356_783E_41B5_9CB80241F3AA.label = Álbum de Fotos 2020_03_MBA_SEMANA INTERNACIONAL DE ELECTIVAS_31
+album_36CEC440_2356_783E_41B5_9CB80241F3AA_0.label = 2020_03_MBA_SEMANA INTERNACIONAL DE ELECTIVAS_31
+album_36CEC440_2356_783E_41B5_9CB80241F3AA_1.label = 2020_10_EX EDUCATION_PDDIII 2020_REGRESO A INALDE_17
+album_36CEC440_2356_783E_41B5_9CB80241F3AA_2.label = 2020_11_EX EDUCATION_PADE 2020_REGRESO A INALDE_3
+album_36CEC440_2356_783E_41B5_9CB80241F3AA_3.label = 2020_11_EX EDUCATION_PADE 2020_REGRESO A INALDE_14
+album_36CEC440_2356_783E_41B5_9CB80241F3AA_4.label = 2020_11_EX EDUCATION_PADE 2020_REGRESO A INALDE_17
+album_36CEC440_2356_783E_41B5_9CB80241F3AA_5.label = 2020_11_MBA_F.S_2019-2021_REGRESO A INALDE_5
+album_36CEC440_2356_783E_41B5_9CB80241F3AA_6.label = 2020_11_MBA_F.S_2019-2021_REGRESO A INALDE_28
+album_36CEC440_2356_783E_41B5_9CB80241F3AA_7.label = 2020_11_MBA_F.S_2019-2021_REGRESO A INALDE_29
+album_3719729A_2FFE_FF56_41A3_5D6111B19155.label = Álbum de Fotos 2019_03_II FORO INALDE_2
+album_3719729A_2FFE_FF56_41A3_5D6111B19155_0.label = 2019_03_II FORO INALDE_2
+album_3719729A_2FFE_FF56_41A3_5D6111B19155_1.label = 2019_03_II FORO INALDE_3
+album_3719729A_2FFE_FF56_41A3_5D6111B19155_2.label = 2019_03_II FORO INALDE_FEDERICO MARTÍNEZ_45
+album_3719729A_2FFE_FF56_41A3_5D6111B19155_3.label = 2019_03_II FORO INALDE_SELFIE_76
+album_3719729A_2FFE_FF56_41A3_5D6111B19155_4.label = 2019_09_LAMS2019_1
+album_3719729A_2FFE_FF56_41A3_5D6111B19155_5.label = 2019_09_LAMS2019_36
+album_3719729A_2FFE_FF56_41A3_5D6111B19155_6.label = 2019_09_LAMS2019_ROHIT DESHPANDE_132
+album_37511F43_234E_48C2_41B7_D662256C6CA8.label = Álbum de Fotos Tienda 1
+album_37511F43_234E_48C2_41B7_D662256C6CA8_0.label = Tienda 1
+album_37511F43_234E_48C2_41B7_D662256C6CA8_1.label = Tienda 2
+album_37511F43_234E_48C2_41B7_D662256C6CA8_2.label = Tienda 3
+album_37511F43_234E_48C2_41B7_D662256C6CA8_3.label = Tienda 4
+album_37511F43_234E_48C2_41B7_D662256C6CA8_4.label = Tienda 5
+album_3790E242_23CE_F8C2_41BA_7E9EBC20315C.label = Álbum de Fotos 2020_10_EX EDUCATION_PDDIII 2020_REGRESO A INALDE_5
+album_3790E242_23CE_F8C2_41BA_7E9EBC20315C_0.label = 2020_10_EX EDUCATION_PDDIII 2020_REGRESO A INALDE_5
+album_3790E242_23CE_F8C2_41BA_7E9EBC20315C_1.label = 2020_10_EX EDUCATION_PDDIII 2020_REGRESO A INALDE_7
+album_3790E242_23CE_F8C2_41BA_7E9EBC20315C_2.label = 2020_11_EX EDUCATION_PADE 2020_REGRESO A INALDE_19
+album_3790E242_23CE_F8C2_41BA_7E9EBC20315C_3.label = 2020_11_MBA_F.S_2019-2021_REGRESO A INALDE_9
+map_F39A49F3_E981_0622_41E8_CDD4EE2DAC35.label = Capture
+panorama_0B852CDB_1828_D505_41A8_EB1CDAA8B86B.label = Arena Sabana
+panorama_0C130A7F_02A6_4AB2_4156_743851906CFD.label = Lab. de recusos hídricos
+panorama_0DFD2098_02A7_F67D_4173_714FE0AA1F55.label = 33. Pasillo lab - arena_0000
+panorama_0F00814B_02A7_D6D3_415A_D0F0E522E04C.label = Sala de música
+panorama_0F0E0AE7_02A5_CBD3_416C_549F3840D2AA.label = Lab. de Manufactura Avanzada
+panorama_0F0E0AF4_02AA_4BB5_4177_C56745A7B71C.label = Lab. de Automatización y Robótica
+panorama_0F0E0AF8_02A5_CBBD_4183_CBEE865A4AA6.label = Lab. de Electrónica
+panorama_0F0E3AF6_02A5_CBB5_4175_CDEF35F9FC62.label = Lab. de Materiales
+panorama_0F0E4B20_02A5_CA4D_4183_8E4520229046.label = Edificio FABLAB
+panorama_0F0F9A8B_02A6_4A53_4182_26B1BADF6648.label = Lab. de Prototipos
+panorama_0F3ED429_02A6_5E5F_417F_7A98ADD11090.label = Cancha sintética de fútbol 11 
+panorama_0F3EE2DB_02A7_BBF3_4182_F3F26D23AF0A.label = Sala de ensayo
+panorama_14341BCE_02AD_C9D2_4181_301A135A6E58.label = Centro de acondicionamiento físico
+panorama_15C5541C_02AD_BE75_417E_52C45959097A.label = Centro de acondicionamiento físico
+panorama_15F2174D_029B_BAD7_4184_CB3B740CFC9C.label = Lab. de Física
+panorama_15F35815_029A_5676_4186_1E047C8FA58B.label = Lab.de Ingeniería Industrial
+panorama_15F3F826_029A_7655_4172_89DFC34560E0.label = Hall primer piso
+panorama_17493702_02A6_5A4D_4143_F2D1DA56DC80.label = Hall cuarto piso
+panorama_17AC671E_02A5_BA72_4174_3C424760F295.label = Hall atelier
+panorama_17C5D7D6_02A5_D9F5_4176_507D5E71A3DC.label = Hall segundo piso
+panorama_17C5E7E9_02A5_B9DF_4104_0D891954BA00.label = Hall tercer piso
+panorama_17CA690C_02A5_F656_4158_55A2E3029F84.label = Hall entrada primer piso
+panorama_181D2DD7_036A_49F3_4187_CE8A5B3E2140.label = Hall principal
+panorama_199A1F5C_036A_4AF5_4163_803B7B168246.label = Auditorio David Mejía Velilla
+panorama_199ECB80_037A_CA4D_4170_15F53576DB60.label = Hall principal
+panorama_1A06B4FD_029B_DFB7_4182_755A26F048B7.label = Lab. LUX - User Xperience
+panorama_1A50ED38_037A_4EBE_4161_6FEFAAEABB80.label = Lab. de Ingeniería Química
+panorama_1A511D61_037A_4ECF_416C_91AD354BA883.label = Lab. de Docencia
+panorama_1A519D8B_037A_4E52_4162_88A13CBE34CC.label = Lab. de Procesos Agroindustriales
+panorama_1C0A436A_03A6_BADD_417A_F9E10E459FA5.label = Escenario múltiple hospitalizacion 1
+panorama_1C0A65F0_03A6_D9CE_4188_96EE5189928F.label = TPR y cirugía
+panorama_1C0BCED4_03A6_4BF5_4166_E2E89C6EB594.label = Escenario simulado N 3
+panorama_1C0BDF89_03A6_4A5F_4187_1A4875A0021D.label = Escenario simulado N. 2
+panorama_1E15E939_039A_D6BF_4180_F077DF944DE0.label = Anfiteatro
+panorama_1ED18300_039A_FA4E_4177_20CEE252FF00.label = Hall segundo piso
+panorama_1F9B69A0_039A_564E_4184_C022112543EC.label = Lab. de Psicología Básica y Aplicada
+panorama_1F9C3552_039A_DECD_4182_C9E720E8D016.label = Hall principal
+panorama_1F9C7864_039A_76D5_4155_DF8DBC4EA43A.label = Lab. de Tecnología en Fisioterapia
+panorama_1F9CE760_039A_5ACD_4170_B4B3E3259CF0.label = Lab. de Neurorehabilitación
+panorama_1F9DB66F_039A_BAD3_4166_2E6167810A64.label = 13. pasillo 2 p1 - Edif G
+panorama_1FA4DAA2_03A5_CA4D_415B_A206509E8E88.label = 73. Hall principal P2 - Edif G
+panorama_1FA58C8A_03A5_CE5D_4186_790159E014C6.label = Studium
+panorama_255E6100_03EA_B64D_4188_03AD2249A690.label = Oratorio principal
+panorama_2650479B_03FA_BA73_4185_7D95FE8A9DFC.label = Hall principal
+panorama_82A6EEFA_9FFC_547B_41D4_A6F6EFB76A9B.label = Hall principal
+panorama_852CE6AF_9ECA_DCB6_41D1_AEA50946C5D4.label = Oficina Rectoría
+panorama_8552D682_9ECB_3F6F_41E3_436BD095EA46.label = Nivel 2 Casa de Gobierno
+panorama_8553E395_9ECB_756A_41BD_A6CE9EC1AEEB.label = Patio Casa de Gobierno
+panorama_856F52A5_9ECB_54B5_4182_CB25AAF9D6F7.label = Lobby Casa de Gobierno
+panorama_8881FDEC_9BCE_EA25_41E2_27D79B669596.label = 8  II_0000
+panorama_8E99EDA0_9F75_B488_41DC_EADDB29829E3.label = Estudio de televisión
+panorama_8F5B3F5A_9BCD_2662_41C2_AF678781ED85.label = Plaza de Balcones
+panorama_90C2358A_9F75_F49B_41C2_8431D2A84229.label = Sala Multimedia
+panorama_90C30007_9F74_EB89_41D3_6A166FE0545A.label = Unisabana Radio
+panorama_90C32BF9_9F75_DC79_41D5_3553BD575FE7.label = Restaurante Escuela
+panorama_90C34AFF_9F74_5C79_41D3_2C0E71CFEDBF.label = 23. pasillo emirosa CPM K
+panorama_90C34B82_9F74_7C8B_41C0_FCA4805AF22C.label = Terraza Restaurante Escuela
+panorama_90C36182_9F74_6C88_41B5_63BC5990AFAE.label = Sala Multimedia
+panorama_90C3A91C_9F74_DDB8_41E0_F718283ADFD3.label = Taller de Gastronomía
+panorama_90C3C560_9F74_B587_41D9_7F9C9CE925F1.label = Control Master - Unisabana Radio
+panorama_90C3D4A2_9F74_548B_41DC_679EE77E0409.label = Restaurante Escuela
+panorama_90C4049C_9F7C_74BF_41D5_3A5EA9946C19.label = 59
+panorama_90C42E29_9F73_D799_4197_FD47420D973B.label = 26. pasillo p2 K
+panorama_90C43E6D_9F7C_5799_41D9_BA8A60535AD2.label = Hall segundo piso
+panorama_90C45175_9F7C_ED89_41E3_558DA17527EA.label = Auditorio K2
+panorama_90C4565A_9F73_D7BB_41B5_9036149D5C9D.label = Control Master
+panorama_90C46660_9F7C_D787_41E0_BDFFC62ACC78.label = Auditorio K1
+panorama_90C46CB2_9F73_B48B_41E0_C94DD37E245A.label = Salón
+panorama_90C4A837_9F73_BB88_41E1_53325AF1021D.label = Estudio de sonido
+panorama_95E423E0_9BB5_7E5E_41CA_176D2F27EF94.label = Inicio de recorrido
+panorama_97528E9F_9BB7_66E3_41CC_B8A1CE9D91C7.label = Edificio E
+panorama_975291D9_9BB7_3A6F_41C9_A545A4730461.label = 18 ext_0000
+panorama_9752E859_9BB7_2A6F_41DD_F9F63255250C.label = Embarcadero
+panorama_9752F548_9BB7_1A6D_41CE_46956D60F2A6.label = Edificio G
+panorama_975322C6_9BB5_1E62_41E0_1D71CD080334.label = 12_0000
+panorama_975350A8_9BB5_1A2D_41D2_591892C3FACA.label = Puente Rojo
+panorama_9753C75D_9BB5_2667_41D2_35E6E2F1C41A.label = 4_0000
+panorama_9753C7F1_9BB5_E63F_41E1_EC502CDC78D3.label = 5 ext_0000
+panorama_975CC206_9BB5_39E5_41DA_8618B43BDD26.label = 11_0000
+panorama_975CC5D6_9BB5_1A65_41D6_DE38ADAAA492.label = 42 ext_0000
+panorama_975CE3C2_9BB6_FE5D_41D0_AAF573864F5C.label = 13_0000
+panorama_975D0C38_9BB7_6A2E_41DF_F0DA3D78E5E2.label = Plaza San Josemaría
+panorama_975D1207_9BB3_39E2_41CD_DD44ED1F749F.label = Mesón de La Sabana
+panorama_975D17EE_9BB7_2625_41CE_8C8D1ED8008A.label = 21 ext_0000
+panorama_975D1DEB_9BB7_2A22_4175_38B59DBC5580.label = Cafetería
+panorama_975D1ED9_9BB3_266F_41E0_593D2D65973F.label = CAF
+panorama_975D3C08_9BB3_29EE_41C7_D2469B699ABB.label = 46 ext_0000
+panorama_975D43A4_9BB3_1E25_41C3_98F40A02694F.label = Edificio F
+panorama_975D4AD4_9BB7_6E66_41E1_F45E74B4B72D.label = Biblioteca Octavio Arizmendi posada
+panorama_975D4EAA_9BB7_262D_41D5_BAC73621BC80.label = Edificio D
+panorama_975D735C_9BB7_1E65_41C9_F836F4A0772E.label = 19 ext_0000
+panorama_975DB714_9BB7_E7E5_41D5_BB44767E3CD5.label = 20 ext_0000
+panorama_975DE610_9BB5_19FD_41CC_3ECEB3D6D37F.label = 3_0000
+panorama_975ED4A3_9BB5_1A23_41C5_95B52D3B435F.label = 30 ext_0000
+panorama_975F08DA_9BB5_2A62_419A_5FF8FFFD0782.label = Puente Gris
+panorama_975F1584_9BB5_7AE5_41DA_43D10A34614C.label = 31 ext_0000
+panorama_975F1855_9BB2_EA66_41C8_7E1BF759DCBC.label = Edificio Atelier
+panorama_975F1F8A_9BB5_26ED_41D4_FD7EDB7463D5.label = 36_0000
+panorama_975F22AC_9BB5_3E25_41B7_D2AA423CBE5B.label = 29 ext_0000
+panorama_975F3B55_9BB5_2E67_41D5_4CC0D88652E2.label = 33 ext_0000
+panorama_975F4216_9BB5_19E5_41CB_97EB7B7B6982.label = Edificio C
+panorama_975FAD19_9BB5_EBEF_41C9_10787D254EFB.label = Edificio B
+panorama_975FFE6A_9BB5_E622_41A9_07F86605860C.label = 35 ext_0000
+panorama_C03668B3_DBB5_7F6C_41DC_0B4627376913.label = DSC00826 Panorama
+panorama_C07459A4_DBB4_F174_41E7_BC72F8CEE2CF.label = DSC00838 Panorama
+panorama_C0BF34C8_DBB5_D73C_41BF_1A813A24C068.label = 9. Pasillo esquina hospital II_Edif G
+panorama_C13119C5_DBB5_5134_41DA_BD20FC2DC6F0.label = 11. pasillo 3 hospital - Edif G
+panorama_C1BCBF2A_DBB4_D17C_41E8_8D87898EFCD1.label = 10. hall hospital G II_Edif G
+panorama_C2BA3ACF_DBB5_D334_419E_A85BA2552C95.label = 45 ext_0000
+panorama_C359E160_DBB3_D1EC_4147_6FEC26B7B940.label = 43.1 ext_0000
+panorama_C40F4E47_DBBD_5334_41D6_12D711AA1C8C.label = Pasillo IPADE
+panorama_C4F1CD69_DBBD_B1FC_41D2_6A882F0D6428.label = Sala estudio IPADE
+panorama_C502646E_DBBC_D7F4_41E6_2B5BE66448C7.label = Entrada IPADE
+panorama_C67CFC49_DBBC_D73C_41BA_4565A82DB65C.label = Entrada edificio
+panorama_C6988174_DBBF_71D4_41B5_57CCB72B93BB.label = Lobby
+panorama_C6BD89A3_DBB3_716C_41EA_E2C7A14808C6.label = Debreafing- Aula especial 3
+panorama_C71F21BE_DBB3_D154_41EA_FA68DC93831A.label = DSC00869 Panorama (1)
+panorama_C7C42BF5_DBBD_50D4_41DB_20981B9953D1.label = Parqueaderos
+panorama_C7E6E98C_DBB3_5134_41AE_2EE78AEA38CD.label = DSC00854 Panorama
+panorama_C82A2528_DB95_517C_41D9_BDE9B5435F65.label = DSC00706 Panorama
+panorama_C8A08B17_DB94_F154_41E0_5ABF52BABB8B.label = Edificio K
+panorama_C94291D0_DB97_512C_41D9_D07485359C3D.label = DSC00670 Panorama
+panorama_C9C65AEE_DB97_B0F4_41E2_C97EED52BB0D.label = DSC00622 Panorama
+panorama_CA04D7E4_DB95_50F4_41EA_14F457854856.label = 22 ext_0000
+panorama_CA66BA4F_DB97_5334_41E2_3FBB08854B84.label = DSC00609 Panorama
+panorama_CACB31FF_DB9C_D0D4_41D3_04C21EBB8BE8.label = Clínica Universidad de la Sabana
+panorama_CB10980D_DB93_5F34_41E8_A3DAC1245CE2.label = Campus
+panorama_CB5E666F_DB9D_53F4_41C1_D18B4E856D1C.label = DSC00953 Panorama
+panorama_CB7BBF86_DB9D_B134_41E3_EAD7A89A71F0.label = DSC00941 Panorama
+panorama_CBB2387D_DB9C_FFD4_41D1_B0525BEF24D1.label = DSC00597 Panorama
+panorama_CC07EC85_DB8D_D734_41E9_A178BAFBAD5E.label = INALDE Business School
+panorama_CD4A8F1F_DB8C_B154_41DE_CD4472380128.label = DSC00917 Panorama
+panorama_CD74ADD1_DB8C_D12C_41B0_B78C46FBFE9B.label = 41 ext_0000
+panorama_CDABDE82_DB8D_732C_41EA_AB208D3EF53F.label = DSC00965 Panorama
+panorama_CDBE7FAC_DB93_5174_41B6_60C013CD13EB.label = DSC00778 Panorama
+panorama_CDE9912B_DB93_B17C_41EB_00A1430EB1E9.label = DSC00905 Panorama
+panorama_CF8C22D8_DB95_50DC_41D8_FE18FCC773A5.label = Edificio H
+panorama_CFE6ABAE_DB94_D174_41D6_2C902E534081.label = DSC00766 Panorama
+panorama_D65CB3A0_DB95_D16C_41A3_06047541DE5A.label = DSC00585 Panorama
+panorama_F17E1E6B_DB95_73FC_41E3_EFA9DD670991.label = Lab. de Medición y Evaluación
+panorama_F1A8BA19_DB97_535C_41DD_7F05B0E941F6.label = 7 ext_0000
+panorama_F1D9DD64_DB94_F1F4_41EB_528254D856BF.label = Canchas Campus
+panorama_F1E694CA_DB97_F73F_41DB_ACEE5BFD1F2F.label = Edificio Ad Portas
+panorama_F29A7106_DB93_5134_41E2_A24BFEADB268.label = 19
+panorama_F3034691_DB8D_732C_41E9_D4E97C4CC3DD.label = Café de La Bolsa P1
+panorama_F3708CC7_DB93_5734_41A1_B31095B77729.label = DSC00637 Panorama
+panorama_F80A70EE_DBB3_50F4_41E9_B1B0BEF5A65E.label = Aula IAE
+panorama_F8C67FC0_DBB5_512C_41D6_E7FD178CF586.label = Sala de estar IESE e IAE
+panorama_F9151D51_DBB5_512C_41D7_4A8CA0389C5C.label = Tienda INALDE
+panorama_F9840151_E82E_873A_41D5_2545EC4D33B8.label = 46. Pasillo 4 P4 - Ad_0000 adportas
+panorama_F9840624_E82E_8D1A_41DB_48E27E480097.label = 50. Escalera estudioteca P3-P2 - adportas
+panorama_F984069A_E82E_8D2E_41C9_52294260829E.label = 69. living lab adportas
+panorama_F98408AC_E82D_856A_41E8_43BBC303780D.label = Terraza Living Lab 
+panorama_F9840FF6_E82F_BAE6_41BB_1F3852004773.label = 56. Pasillo Bloomberg P1 - adportas
+panorama_F9841DF3_E82E_9EFE_41D1_65018363EA1E.label = Living Lab - Diseño y prototipado
+panorama_F9843B47_E82D_BB26_41CF_33E098A100A7.label = Café de La Bolsa P2
+panorama_F9843FDC_E82F_9B2A_41EC_0E37724BFDB5.label = Salón de eventos
+panorama_F9844803_E82E_851E_41EB_B6F7CB87BF0B.label = Estudioteca segundo piso
+panorama_F9844BF7_E82D_9AE6_41DD_CEEDA19BAF3C.label = Auditorio Álvaro del Portillo
+panorama_F9845285_E82F_851A_41E1_294CA8C3B6F6.label = Lab. Bloomberg
+panorama_F9845AE1_E82E_851A_41C7_A5DADBD73457.label = Terraza tercer piso
+panorama_F9845E9F_E82E_7D26_41EC_FFAE2275F28A.label = 80. Adportas pasillo p4 ext salon profe adportas
+panorama_F9846234_E82E_857A_41B0_4393671CE013.label = Hall principal primer piso
+panorama_F984639A_E82E_8B2E_41DD_8B014E2D32B5.label = Sala de estudios flotante
+panorama_F9847591_E82E_8F3A_41BB_A67866FAAB44.label = Terraza segundo piso 
+panorama_F9847CEA_E82F_9EEE_41D9_E3C9739C7B70.label = Hall tercer piso
+panorama_F984A4BA_E82E_8D6E_41EB_A885CCAA89C6.label = Estudioteca tercer piso
+panorama_F984AFD9_E82E_9B2A_41DF_CC67D560E695.label = Hemiciclo
+panorama_F984C290_E82E_853A_41C2_6F85DD6BC908.label = Club de profesores
+panorama_F984E9CA_E82E_872E_41A5_38538BB992E5.label = Living Lab - Coworking
+panorama_F984FE3B_E82E_7D6E_41D0_514DACF279DE.label = Salón
+panorama_F985AD63_E82F_BF1E_41C6_57123F3C336A.label = 53. Monumento hall P2 - adportas
+panorama_F985BA65_E82F_851A_41DE_D86F5668B51F.label = Hall segundo piso
+panorama_F9876002_E82D_851E_41A8_6AFC763C55BC.label = 81. Adportas pasillo P4 extension hemicilo adportas
+panorama_F9B1C66A_DBB7_53FC_41E7_CBEBB095353A.label = Aula IESE
+panorama_F9C09C88_DBB4_D73C_41E2_2B53A822DD6F.label = Capilla
+panorama_F9EED3D6_DBB7_50D4_41DB_020F4C13C7FD.label = Entrada capilla
+panorama_FA34F69F_E82D_8D26_41DB_2C793F8121CC.label = 1. pasillo living - ad_0000 adportas
+panorama_FA8571D6_DBB5_B0D4_41DB_086A323B85C8.label = Comedor exterior
+panorama_FB7795DE_DBB4_D0D4_41EB_7161120C639B.label = Sala de estar IESE e IAE
+panorama_FBA29093_DBBC_CF2C_41D2_7E38EAF63EC4.label = Entrada HARVARD
+panorama_FBA538BF_DBB3_5F54_41A3_173B5BC8C686.label = Pasillo HARVARD
+panorama_FBE845F7_DBB3_70D4_41D2_3917AB7BCFE8.label = Pasillo HARVARD
+panorama_FCE040A1_DB8C_CF6C_41E4_CCA3E43D12B0.label = Restaurante INALDE
+panorama_FD56D577_DB8C_D1D4_41E0_1A4F6E83CF71.label = Restaurante INALDE
+panorama_FDD66FE7_DB8F_F0F4_41E8_57114F16332C.label = Entrada restaurante INALDE
+panorama_FDEB3FED_DB8F_70F4_41CE_120A5717ED8B.label = Aula IPADE
+panorama_FE1EB836_DB8D_5F54_41D6_916E71BAF1D9.label = Sala de estar IPADE
+panorama_FE935A2E_DB8D_F374_41E1_447FE21DE312.label = Sala de estudio HARVARD
+panorama_FF01EB11_DB8C_B12C_41E9_ABFF246807FA.label = Sala de estar HARVARD
+panorama_FF55FD85_DB8D_7134_41E4_75E76731A729.label = Aula HARVARD
+panorama_FFDFE295_DBB3_D354_41EA_90C3E05EC204.label = Sala de estar IESE e IAE
+
+## Hotspot
+
+### Tooltip
+FlatHotspotPanoramaOverlayArea_B7BEE439_A3D2_5566_41E0_3F7ACDC39A76.toolTip = Oratorio
+FlatHotspotPanoramaOverlayArea_D24E02D2_C805_5851_41E4_419D98B7838B.toolTip = Edificio K
+FlatHotspotPanoramaOverlayArea_D2644308_C805_59B1_41CE_F2906876982E.toolTip = Edificio G
+FlatHotspotPanoramaOverlayArea_D266C2EF_C805_584F_41D3_B22880F8FE73.toolTip = Edificio D
+FlatHotspotPanoramaOverlayArea_D26752FC_C805_5851_41CC_C13A2FDDB2B7.toolTip = Biblioteca Octavio Arizmendi Posada
+FlatHotspotPanoramaOverlayArea_D2682325_C805_59F3_41E6_F9FE2F6BB353.toolTip = Edificio Atelier
+FlatHotspotPanoramaOverlayArea_D26A4314_C805_59D1_41E1_E9E990D2A329.toolTip = Casa de Gobierno
+FlatHotspotPanoramaOverlayArea_D26C333E_C805_59D1_41DC_11CBBDB2914D.toolTip = Edificio B
+FlatHotspotPanoramaOverlayArea_D26E3332_C805_59D1_41B2_DB039C6A2983.toolTip = Centro de Acondicionamiento Físico
+FlatHotspotPanoramaOverlayArea_D3904357_C805_585F_41AF_99D45E4654B7.toolTip = Edificio F
+FlatHotspotPanoramaOverlayArea_D391F364_C805_5871_41D7_3118A6CD010C.toolTip = Edificio H
+FlatHotspotPanoramaOverlayArea_D392334A_C805_59B1_41A1_DF80EB5D61BA.toolTip = Edificio C
+FlatHotspotPanoramaOverlayArea_D3951381_C805_58B3_41E6_F06CE1FE9387.toolTip = Clínica Universidad de la Sabana
+FlatHotspotPanoramaOverlayArea_D397F371_C805_5853_41E7_075356F51CC6.toolTip = INALDE Business School
+FlatHotspotPanoramaOverlayArea_D39BF38D_C805_58B3_41DB_A240188C1E58.toolTip = FABLAB
+FlatHotspotPanoramaOverlayArea_E828465A_C80A_B851_41CF_49AF91C4DBD9.toolTip = Edificio Ad Portas
+HotspotPanoramaOverlayArea_89448A60_9E49_57AB_41E1_E77241698569.toolTip = PAPER  CONSEJO DIRECTIVO 24 JUNIO 2021
+
+## Acción
+
+### PDF
+PopupPDFBehaviour_87442E8E_9ECB_2F77_4187_87B07A75194F.url = files/PAPER  CONSEJO DIRECTIVO 24 JUNIO 2021_es.pdf
+
+### URL
+LinkBehaviour_076ED6A3_18E8_7504_41A3_4A452B0A1D4F.source = https://www.unisabana.edu.co/
+LinkBehaviour_0E830997_1818_FF0C_41A6_C49769C99BD5.source = https://www.facebook.com/udelasabana/
+LinkBehaviour_0F61E905_1818_BF0C_41A6_CB8EA8F88AFD.source = https://www.youtube.com/user/sabanahoy
+LinkBehaviour_0F65EE1F_1818_B53D_41B5_43EC7ABED859.source = https://www.instagram.com/unisabana/?hl=en
+LinkBehaviour_0F6BE29A_1818_CD04_419C_6CAF3E8A40C2.source = https://twitter.com/unisabana?lang=es
+LinkBehaviour_38F5023B_18E9_CD04_41B4_B9CE04C1F9D1.source = https://www.unisabana.edu.co/
+LinkBehaviour_777623EE_626E_D716_41B1_48AAECCC1329.source = https://xnova360.com/
+PopupWebFrameBehaviour_0B049EED_2B3C_8AA9_41C4_4A37240ED711.url = https://www.unisabana.edu.co/facultaddecomunicacion/
+PopupWebFrameBehaviour_0EEC6B4A_2CDC_8BE8_41AD_75DB9BB831A4.url = https://www.unisabana.edu.co/programas/unidades-academicas/facultad-de-ingenieria/laboratorios/
+PopupWebFrameBehaviour_150978A6_0DFB_2455_41A3_73B92D6FC2F5.url = //www.youtube.com/embed/efshVvAf6S4
+PopupWebFrameBehaviour_28F18F9B_3580_7EFF_4161_7DF0D50FF71F.url = https://www.unisabana.edu.co/facultaddederechoycienciaspoliticas/
+PopupWebFrameBehaviour_2A4678BA_0D9B_65BD_4194_3FCEC93E9FC2.url = https://mpembed.com/show/?m=RTy7rd6LZVk&amp;mpu=449&amp;mpv=RTy7rd6LZV
+PopupWebFrameBehaviour_2BE5A94D_3581_8258_41B4_7EEE0D1B0660.url = https://www.unisabana.edu.co/escuelainternacionaldecienciaseconomicasyadministrativas/
+PopupWebFrameBehaviour_2BF6D5D7_3583_8248_41BF_E34B6CD08EB4.url = https://www.unisabana.edu.co/temasunidades/inscripcion-de-horario-2021-2/unidades-transversales/centro-internacional-de-lenguas-y-culturas-extranjeras/
+PopupWebFrameBehaviour_3117B79D_2B45_9B69_41C5_E94E85E7BB35.url = https://www.unisabana.edu.co/facultaddepsicologia/
+PopupWebFrameBehaviour_317E3311_2B45_9B79_41C0_D339110B4F44.url = https://www.unisabana.edu.co/facultaddefilosofiaycienciashumanas/
+PopupWebFrameBehaviour_3282776E_2CC3_7BAB_4179_CBF76E94E374.url = https://www.unisabana.edu.co/programas/carreras/escuela-internacional-de-ciencias-economicas-y-administrativas/gastronomia/restaurante-escuela/
+PopupWebFrameBehaviour_329F8635_2B45_7DB9_41AE_A3464F1B5316.url = https://www.unisabana.edu.co/facultaddeeducacion/
+PopupWebFrameBehaviour_33B63EAE_2B4C_8AA8_41C1_E930FBA145A3.url = https://www.unisabana.edu.co/facultaddeingenieria/
+PopupWebFrameBehaviour_35F635EC_2B5D_7EAF_4195_0B256B50B7ED.url = https://www.unisabana.edu.co/programas/unidades-academicas/facultad-de-enfermeria-y-rehabilitacion/crear-20/hospital-simulado-y-laboratorios-de-practica/
+PopupWebFrameBehaviour_36EA02D4_2B4D_9AFF_41B8_6DF8151E2DF1.url = https://www.unisabana.edu.co/facultaddemedicina/
+PopupWebFrameBehaviour_3D153F2F_2BC4_8470_41C4_5EC68775F8C2.url = https://www.unisabana.edu.co/biblioteca/
+PopupWebFrameBehaviour_865AD61D_9EC7_DF9A_41D4_9FE88D4746F4.url = https://mpembed.com/show/?m=SSUHziMxHpX&amp;mpu=449
+PopupWebFrameBehaviour_C84DECAD_D86A_2A99_41DD_202DEC857377.url = //www.youtube.com/embed/UzuQ2wFqVvU
+PopupWebFrameBehaviour_C86C0487_D866_1A89_41D5_6DDC3CB17860.url = https://tienda.inalde.edu.co/
+PopupWebFrameBehaviour_C8950DB9_D86D_EAF9_41D8_8B3A4C393B2F.url = https://tienda.inalde.edu.co/32-ropa
+PopupWebFrameBehaviour_C8BDB30E_D86E_7F9B_41D7_C7182F0765C6.url = https://tienda.inalde.edu.co/34-accesorios
+PopupWebFrameBehaviour_C8C9BB9B_D86E_6EB9_41D4_D9E3075F1478.url = https://tienda.inalde.edu.co/35-viaje
+PopupWebFrameBehaviour_C8CE3D39_D86E_2BF8_41E1_8EC71A58D26B.url = https://tienda.inalde.edu.co/33-oficina
+PopupWebFrameBehaviour_C8DEDD24_D86D_EB8F_41E5_9A0EE150B4B1.url = https://tienda.inalde.edu.co/3-libros
+PopupWebFrameBehaviour_CC4469BB_D8A5_EAF8_41E1_8515FED9B739.url = //www.youtube.com/embed/mMpWBQzCVbo
+PopupWebFrameBehaviour_CD536707_D8AA_2789_41E2_E841C62A04C2.url = //www.youtube.com/embed/mMpWBQzCVbo
+PopupWebFrameBehaviour_CD6748AD_D8AA_6A99_41E8_E46F7F7D1BFB.url = //www.youtube.com/embed/fGyJ-s8oyFc?v=fGyJ-s8oyFc
+PopupWebFrameBehaviour_CD968629_D8A6_3999_41E4_A28130BCDCD9.url = //www.youtube.com/embed/UhmdAB1RmA4
+PopupWebFrameBehaviour_CD9F672C_D8A6_279F_41CD_158D7EBC1F1E.url = //www.youtube.com/embed/zb5zDbiyC9o
+PopupWebFrameBehaviour_CDFCA7AB_D8AE_E698_41C5_12F4B74D6651.url = //www.youtube.com/embed/sAfxmVZvQ14
